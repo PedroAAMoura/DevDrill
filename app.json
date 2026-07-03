@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "DevDrill",
-    "slug": "DevDrill",
+    "slug": "devdrill",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "078013a1-6b7c-468b-bc71-d8128b4fe174"
+      }
+    },
+    "owner": "pedroaamouras-team"
   }
 }
